@@ -1,0 +1,196 @@
+body, h1, h2, p, ul, table {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Gowun Batang", serif;
+    background-color: rgb(159, 159, 159);
+    line-height: 1.7;
+    
+}
+.main-name {
+    background-color: rgb(32, 84, 61);
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.container {    /* 페이지를 전체를 감싸는 컨테이너 (가운데 정렬을 위해 */
+    width: 90%;
+    max-width: 800px;  /* 화면이 아무리 커져도 최대 너비는 800px */
+    margin: 40px auto;  /* 위아래 40px, 좌우는 자동으로 여백을 줘서 가운데 정렬 */
+    padding: 40px;
+    background-color: rgb(245, 245, 245);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: bolder;
+    color: rgb(0, 0, 0);
+    margin-bottom: 10px;
+}
+ul {
+    list-style-type: none;  /* 기본 점 제거 */
+}
+
+/* input[type="text"], textarea {
+
+} */
+
+/* button[type="submit"] {
+
+} */
+
+.skill {
+  list-style: none;       
+  padding: 0;
+  margin: 0;
+  display: flex;         
+  gap: 10px;             
+}
+
+.skill li {
+  border: 2px solid #4CAF50; 
+  padding: 8px 16px;          
+  border-radius: 6px;       
+  background: transparent;   
+  color: #333;              
+  font-weight: 600;
+}
+
+
+h2 {
+    display: inline;
+    padding: 5px 10px;
+    margin: 15px;
+    background-color: rgb(20, 151, 68);
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+}
+
+.table1 {
+  width: 60%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  font-family: "Pretendard", "맑은 고딕", sans-serif;
+  font-size: 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.table1 caption {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.table1 thead th {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.table1 tbody th {
+  background-color: #f2f2f2;
+  padding: 10px;
+  border: 1px solid #ddd;
+  font-weight: 600;
+}
+
+.table1 td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.table1 tbody tr:hover td {
+  background-color: #f9f9f9;
+}
+
+.img {
+    img {
+  max-width: 80%;  /* 부모 요소보다 커지지 않도록 */
+  height: auto;     /* 비율을 유지하면서 자동 조정 */
+  display: block;   /* inline 특성을 없애고 블록으로 배치 */
+  margin: 0 auto;   /* 가운데 정렬 (원하면 사용) */
+}
+}
+
+.book {
+  max-width: 500px;
+  margin: 30px auto;
+  font-family: "Pretendard", "맑은 고딕", sans-serif;
+  color: #333;
+}
+
+
+
+hr {
+  border: none;
+  border-top: 2px solid #ddd;
+  margin-bottom: 20px;
+}
+
+fieldset {
+  border: 2px solid #4CAF50;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #fafafa;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+legend {
+  font-weight: bold;
+  color: #4CAF50;
+  padding: 0 8px;
+}
+
+
+fieldset div {
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  resize: none;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #45a049;
+}

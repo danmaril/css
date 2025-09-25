@@ -4,35 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My profile</title>
+    
     <link rel="stylesheet" href="my_profile.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+
 </head>
 <body>
+
+<div class="container">
     <header>
-    <h1>이정웅 (Jungwoong Lee)</h1>
-    </header>
-    <main>
+    <h1 class="main-name">이정웅 (Jungwoong Lee)</h1>
+   
     <h3>안녕하세요 ! 성장을 즐기는 예비 개발자 <b>이정웅</b>입니다<br>
     <em>"배움에는 끝이 없다"</em>는 말을 좋아합니다.</h3>
-    </main>
+    
+     </header>
     <div>
-        <header>
+        
         <h2>🦴보유 기술 (Skills)</h2>
-        </header>
+        
+        <hr>
+        
         <main>
-        <ul>
+        <ul class="skill">
             <li>HTML5</li>
             <li>CSS3</li>
             <li>JavaScript</li>
         </ul>
         </main>
+            <br>
             <hr>
     </div>
     <div>
-        <header>
+        
         <h2>🎈시간표 (Schedule)</h2>
-        </header>
+      <hr>
         <main>
-        <table>
+        <table class="table1">
             <caption>2025년 1학기 시간표</caption>
             <thead>
                 <tr>
@@ -45,12 +56,12 @@
             <tbody>
                 <tr>
                     <th>1교시</th>
-                    <th>웹 프로그래밍 기초</th>
-                    <th rowspan="2">자료구조</th>
+                    <td>웹 프로그래밍 기초</td>
+                    <td rowspan="2">자료구조</td>
                 </tr>
                 <tr>
                     <th>2교시</th>
-                    <th>웹 프로그래밍 기초</th>
+                    <td>웹 프로그래밍 기초</td>
                 </tr>
             </tbody>
         </table>
@@ -58,47 +69,48 @@
     </div>
 
     <div>
-        <header>
+     <br><hr>
         <h2>🎁좋아하는 사진</h2>
-        </header>
-        <main>
-        <img src="dog.jpeg" alt="dog" width="400" height="300">
-        <figcaption>제가 가장 좋아하는 강아지 입니다.</figcaption>
+     <hr>
+     <br>
+        <main class="img">
+        <img src="dog.jpeg" alt="dog">
+        <figcaption style="text-align: center;">우리집 강아지  사진 입니다.</figcaption>
         </main>
     </div>
 
     <div>
-        <header>
+    <br> <hr>
         <h2>🎧좋아하는 음악</h2>
-        </header>
+     <hr>
         <main>
         <audio src="AnyConv.com__videoplayback.mp3" controls></audio>
         </main>
     </div>
         <hr>
     <div>
-        <header>
+   
         <h2>🔗관련 링크 (Links)</h2>
-        </header>
+     <hr>
         <main>
-        <h5>저의 포트폴리오를 더 보고 싶다면 <a href="https://github.com/danmaril/danmaril.git" target="_blank">제 깃허브</a>를 방문해주세요.</h5>
+        <h5 style="text-align: center;">저의 포트폴리오를 더 보고 싶다면 <a href="https://github.com/danmaril/danmaril.git" target="_blank">제 깃허브</a>를 방문해주세요.</h5>
         </main>
     </div>
 
     <div>
-        <header>
+     <br><br><hr>
         <h2>방명록 (Guestbook)</h2>
-        </header>
-        <main>
+      <br><hr>
+        <main class="book">
         <form action="#" method="post"></form>
         <fieldset>
             <legend id="guestbook">방명록 남기기</legend>
             <div>
-                <label for="name">이름 : </label>
+                <label for="name">이름 : </label><br>
                 <input type="text" placeholder="성함을 적어주세요">
             </div>
             <div>
-                <label for="memo">내용 : </label>
+                <label for="memo">내용 : </label><br>
                 <textarea name="memo" id="memo" cols="23" rows="5" placeholder="자유롭게 작성해주세요"></textarea>
             </div>
 
@@ -111,5 +123,7 @@
      <footer>
         Copyright 2025. Jungwoong Lee. All rights reserved.
     </footer>
+
+</div>
 </body>
 </html>
