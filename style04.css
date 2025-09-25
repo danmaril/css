@@ -1,0 +1,22 @@
+.button {
+    display: inline-block;
+    padding: 15px 30px;
+    margin: 20px;
+    background-color: rgb(22, 162, 249);
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;   /* 상태가 변할 떄 부드러운 애니메이션 효과 주기*/
+
+    transition: all 0.8s ease;  /* all:모든 속성 변화에 / 0.8초 동안 / ease: 부드럽게 */
+}
+
+.button:hover {     /* hover: 마우스 커서를 올렸을 때의 상태를 선택 */
+    background-color: blue;
+    transform: translateY(-5px); /* Y축으로 -5px(위로) 이동 */
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.button:active {        /* active: 요소를 클릭하고 있는 동안의 상태를 선택 */
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}
